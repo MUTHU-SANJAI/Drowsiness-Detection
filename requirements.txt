@@ -1,0 +1,9 @@
+streamlit
+opencv-python
+dlib
+numpy
+scipy
+imutils
+pandas
+reportlab
+matplotlib
